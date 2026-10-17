@@ -40,7 +40,7 @@ export default function FilmZoom() {
             <p className="text-[13px] font-semibold text-ink2">Client app, iPhone, Apple Watch and Android</p>
             <p className="display mt-2 text-[2.2rem] text-ink">GoPilates</p>
             <p className="mt-3 text-[15.5px] leading-relaxed text-ink2">
-                A French-first Pilates subscription app, rated 4.4 by 208 people in France. About 16,000 lines of Swift, a native Kotlin app on Android, and an Apple Watch companion.
+                A French-first Pilates subscription app, rated 4.4 in France. About 16,000 lines of Swift, a native Kotlin app on Android, and an Apple Watch companion.
             </p>
             <Link href="/work/gopilates" className="link pointer-events-auto mt-4 inline-block">Read the case study</Link>
         </>

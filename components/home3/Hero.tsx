@@ -198,7 +198,7 @@ export default function Hero() {
                     <motion.div style={still ? undefined : { y: copyY, opacity: copyOpacity }} className="max-w-[640px] max-md:!transform-none max-md:!opacity-100">
                         <SplitReveal as="h1" text="I build native apps for iPhone, Mac and Android." delay={0.15} className="display text-[clamp(2.2rem,10vw,3rem)] text-ink [text-wrap:balance] sm:text-[3.9rem] lg:text-[4.5rem]" />
                         <motion.p initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7, duration: 0.7, ease: [0.23, 1, 0.32, 1] }} className="mt-4 max-w-[34rem] text-[16.5px] leading-[1.55] text-ink2 md:mt-6 md:text-[20px] md:leading-relaxed">
-                            GoPilates is rated 4.4 by 208 people in France. Hope Assistant books a therapy practice&apos;s appointments on its own. I built both.
+                            GoPilates is rated 4.4 in France. Hope Assistant books a therapy practice&apos;s appointments on its own. I built both.
                         </motion.p>
                         <motion.div initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.85, duration: 0.7, ease: [0.23, 1, 0.32, 1] }} className="mt-6 flex flex-wrap items-center gap-3 md:mt-9">
                             <a href={BOOK_CALL} target="_blank" rel="noopener noreferrer" className="btn btn-accent">

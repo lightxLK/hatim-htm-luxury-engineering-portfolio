@@ -120,7 +120,7 @@ export const projects: Project[] = [
         private: true,
         clientWork: true,
         title: "GoPilates",
-        description: "French-first Pilates app for women, live on the App Store and Google Play, rated 4.4 from 208 ratings in France. Native on both: SwiftUI on iPhone and Apple Watch, Kotlin and Jetpack Compose on Android. Client build.",
+        description: "French-first Pilates app for women, live on the App Store and Google Play, rated 4.4 in France. Native on both: SwiftUI on iPhone and Apple Watch, Kotlin and Jetpack Compose on Android. Client build.",
         longDescription: "A native iPhone, Apple Watch and Android app built for a French app studio, live on the App Store since April 2026 and on Google Play. On iOS, a 28-step onboarding leads into a RevenueCat paywall; workouts go to HealthKit; user data lives in SwiftData and syncs through CloudKit; sessions run as Live Activities; and an AI meal scan reads a photo of a plate through a small serverless proxy, so the API key never ships inside the app. The Android version is native too: Kotlin and Jetpack Compose with RevenueCat and Health Connect. iOS releases go out through Xcode Cloud.",
         tech: ["SwiftUI", "SwiftData", "CloudKit", "RevenueCat", "HealthKit", "watchOS", "Kotlin", "Jetpack Compose"],
         metrics: [
@@ -137,7 +137,7 @@ export const projects: Project[] = [
         problem: "The studio needed a French-first Pilates subscription app that could hold its own in a crowded fitness category: a premium feel, an onboarding that converts, and builds that clear App Review quickly so marketing can start on schedule.",
         solution: "SwiftUI organised by feature, with shared services (subscriptions, HealthKit, notifications, the Watch bridge) injected through the environment. Premium access hangs on a RevenueCat entitlement, so offers change without an app update. The paywall leads with the billed price, the tracking prompt waits until the app is active, and the AI meal scan runs behind a server-side proxy.",
         outcomes: [
-            "Rated 4.4 from 208 ratings on the French App Store",
+            "Rated 4.4 on the French App Store",
             "Native on iPhone, Apple Watch and Android, with data synced through CloudKit on iOS",
             "28-step onboarding into a RevenueCat paywall; offers change without a release",
             "App Review findings on tracking consent and paywall pricing fixed within days",

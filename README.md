@@ -7,7 +7,7 @@
 
 # hatimelhassak.is-a.dev
 
-The portfolio of Hatim El Hassak, a senior product engineer who builds native apps for iPhone, Mac and Android, and the systems behind them.
+The portfolio of Hatim El Hassak, a product engineer who builds native apps for iPhone, Mac and Android, and the systems behind them.
 
 **Live:** [hatimelhassak.is-a.dev](https://hatimelhassak.is-a.dev)
 

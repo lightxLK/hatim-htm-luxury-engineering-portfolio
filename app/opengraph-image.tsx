@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Hatim El Hassak, senior product engineer";
+export const alt = "Hatim El Hassak, product engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -21,7 +21,7 @@ export default function OpengraphImage() {
                     fontFamily: "sans-serif",
                 }}
             >
-                <div style={{ display: "flex", fontSize: 30, fontWeight: 600, color: "#4A4C52" }}>Hatim El Hassak, senior product engineer</div>
+                <div style={{ display: "flex", fontSize: 30, fontWeight: 600, color: "#4A4C52" }}>Hatim El Hassak, product engineer</div>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                     <div style={{ display: "flex", fontSize: 76, fontWeight: 800, letterSpacing: "-0.04em", lineHeight: 1.04, maxWidth: 980 }}>
                         I build native apps for iPhone, Mac and Android.

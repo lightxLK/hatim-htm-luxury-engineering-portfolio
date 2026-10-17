@@ -26,7 +26,7 @@ const clash = localFont({
     display: "swap",
 });
 
-const TITLE = "Hatim El Hassak, senior product engineer";
+const TITLE = "Hatim El Hassak, product engineer";
 const DESCRIPTION =
     "Native apps for iPhone, Mac and Android, and the systems behind them. GoPilates, Hope Assistant, Viral OS, Estelle and more, written up as case studies.";
 
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
     title: { default: TITLE, template: "%s, Hatim El Hassak" },
     description: DESCRIPTION,
-    keywords: ["senior iOS developer", "SwiftUI", "Kotlin", "Next.js", "product engineer", "freelance", "Hatim El Hassak"],
+    keywords: ["iOS developer", "SwiftUI", "Kotlin", "Next.js", "product engineer", "freelance", "Hatim El Hassak"],
     authors: [{ name: "Hatim El Hassak", url: SITE_URL }],
     creator: "Hatim El Hassak",
     alternates: { canonical: "/" },

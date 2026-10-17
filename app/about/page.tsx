@@ -10,7 +10,7 @@ import { BOOK_CALL } from "@/lib/site";
 
 export const metadata: Metadata = {
     title: "About",
-    description: "Hatim El Hassak, senior product engineer: how he got here, how he works, and what he's built since 2020.",
+    description: "Hatim El Hassak, product engineer: how he got here, how he works, and what he's built since 2020.",
 };
 
 const STEPS = [
@@ -37,7 +37,7 @@ export default function AboutPage() {
                     <SplitReveal as="h1" text="I'm Hatim. I build apps, end to end." className="display text-[3.2rem] text-ink md:text-[5.6rem]" />
                     <Reveal delay={0.4}>
                         <p className="mt-6 max-w-2xl text-[19px] leading-relaxed text-ink2">
-                            A senior product engineer working from Manila, in English, French and Arabic. I&apos;ve shipped software since 2020, and since late 2023 I&apos;ve built apps for a French studio.
+                            A product engineer working from Manila, in English, French and Arabic. I&apos;ve shipped software since 2020, and since late 2023 I&apos;ve built apps for a French studio.
                         </p>
                     </Reveal>
                 </div>

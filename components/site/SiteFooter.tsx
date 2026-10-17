@@ -8,7 +8,7 @@ export default function SiteFooter() {
                 <div>
                     <p className="text-lg font-bold tracking-title">Hatim El Hassak</p>
                     <p className="mt-2 max-w-sm text-[15px] leading-relaxed text-ink2">
-                        Senior product engineer. Native apps for iPhone, Mac and Android, and the systems behind them.
+                        Product engineer. Native apps for iPhone, Mac and Android, and the systems behind them.
                     </p>
                 </div>
                 <nav className="flex flex-col gap-2 text-[15px] text-ink2" aria-label="Footer">
